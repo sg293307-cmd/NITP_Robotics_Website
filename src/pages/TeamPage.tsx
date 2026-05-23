@@ -329,7 +329,7 @@ export function TeamPage() {
         </div>
       </section>
 
-
+{/*Web Team*/}
 <section className="py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -341,7 +341,7 @@ export function TeamPage() {
           >
             <span className="text-sm font-semibold text-primary uppercase tracking-wider">Web Members</span>
             <h2 className="text-4xl font-heading font-bold mt-2 mb-2">Web Team</h2>
-            <p className="text-lg text-muted-foreground">Driving technical excellence and innovation</p>
+            <p className="text-lg text-muted-foreground">Turning ideas into interactive experiences.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
